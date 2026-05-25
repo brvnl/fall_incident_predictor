@@ -1,0 +1,727 @@
+|--- need_classification_nan <= 0.66
+|   |--- vitals_blood_pressure <= 0.54
+|   |   |--- ICD_H35.30 <= 5.43
+|   |   |   |--- need_classification_safety_falls_wandering_and_risk_prevention <= 2.43
+|   |   |   |   |--- vitals_weight <= 3.75
+|   |   |   |   |   |--- ICD_G20 <= 6.35
+|   |   |   |   |   |   |--- ICD_R41.82 <= 1.98
+|   |   |   |   |   |   |   |--- ICD_R60.9 <= 3.15
+|   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 0.16
+|   |   |   |   |   |   |   |   |   |--- ICD_F06.2 <= 7.01
+|   |   |   |   |   |   |   |   |   |   |--- need_classification_functional_status_adls_and_rehabilitation <= 3.25
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 10
+|   |   |   |   |   |   |   |   |   |   |--- need_classification_functional_status_adls_and_rehabilitation >  3.25
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |--- ICD_F06.2 >  7.01
+|   |   |   |   |   |   |   |   |   |   |--- ICD_F20.9 <= 2.67
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- ICD_F20.9 >  2.67
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  0.16
+|   |   |   |   |   |   |   |   |   |--- vitals_pain_level <= -0.47
+|   |   |   |   |   |   |   |   |   |   |--- ICD_J18.9 <= 1.42
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- ICD_J18.9 >  1.42
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- vitals_pain_level >  -0.47
+|   |   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 0.46
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  0.46
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |--- ICD_R60.9 >  3.15
+|   |   |   |   |   |   |   |   |--- ICD_G40.909 <= 3.25
+|   |   |   |   |   |   |   |   |   |--- ICD_I10 <= -0.47
+|   |   |   |   |   |   |   |   |   |   |--- ICD_R41.841 <= 0.69
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- ICD_R41.841 >  0.69
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- ICD_I10 >  -0.47
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_G40.909 >  3.25
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- ICD_R41.82 >  1.98
+|   |   |   |   |   |   |   |--- ICD_G30.9 <= 2.42
+|   |   |   |   |   |   |   |   |--- ICD_R29.3 <= 2.47
+|   |   |   |   |   |   |   |   |   |--- ICD_F51.01 <= 4.28
+|   |   |   |   |   |   |   |   |   |   |--- ICD_Z95.0 <= 2.23
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- ICD_Z95.0 >  2.23
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- ICD_F51.01 >  4.28
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- ICD_R29.3 >  2.47
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- ICD_G30.9 >  2.42
+|   |   |   |   |   |   |   |   |--- incident_week <= 0.08
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- incident_week >  0.08
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- ICD_G20 >  6.35
+|   |   |   |   |   |   |--- ICD_R13.12 <= 1.09
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_R13.12 >  1.09
+|   |   |   |   |   |   |   |--- ICD_M62.59 <= 1.30
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- ICD_M62.59 >  1.30
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- vitals_weight >  3.75
+|   |   |   |   |   |--- vitals_pain_level <= -0.47
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- vitals_pain_level >  -0.47
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- need_classification_safety_falls_wandering_and_risk_prevention >  2.43
+|   |   |   |   |--- vitals_pain_level <= -0.47
+|   |   |   |   |   |--- vitals_weight <= 0.48
+|   |   |   |   |   |   |--- vitals_blood_pressure <= -0.25
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- vitals_blood_pressure >  -0.25
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- vitals_weight >  0.48
+|   |   |   |   |   |   |--- ICD_R13.12 <= 1.09
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_R13.12 >  1.09
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- vitals_pain_level >  -0.47
+|   |   |   |   |   |--- ICD_F03.90 <= 1.15
+|   |   |   |   |   |   |--- ICD_F31.9 <= 2.11
+|   |   |   |   |   |   |   |--- ICD_I48.20 <= 2.24
+|   |   |   |   |   |   |   |   |--- ICD_R26.9 <= 1.57
+|   |   |   |   |   |   |   |   |   |--- incident_week <= 1.28
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- incident_week >  1.28
+|   |   |   |   |   |   |   |   |   |   |--- ICD_G30.9 <= 2.42
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- ICD_G30.9 >  2.42
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- ICD_R26.9 >  1.57
+|   |   |   |   |   |   |   |   |   |--- ICD_R27.8 <= 0.64
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_R27.8 >  0.64
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- ICD_I48.20 >  2.24
+|   |   |   |   |   |   |   |   |--- ICD_M62.81 <= -0.05
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- ICD_M62.81 >  -0.05
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_F31.9 >  2.11
+|   |   |   |   |   |   |   |--- ICD_M62.81 <= -0.05
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- ICD_M62.81 >  -0.05
+|   |   |   |   |   |   |   |   |--- vitals_pain_level <= 1.09
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- vitals_pain_level >  1.09
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- ICD_F03.90 >  1.15
+|   |   |   |   |   |   |--- ICD_I10 <= -0.47
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- ICD_I10 >  -0.47
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |--- ICD_H35.30 >  5.43
+|   |   |   |--- ICD_F32.A <= 0.94
+|   |   |   |   |--- ICD_R29.6 <= 1.33
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- ICD_R29.6 >  1.33
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- ICD_F32.A >  0.94
+|   |   |   |   |--- ICD_K59.00 <= 0.89
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- ICD_K59.00 >  0.89
+|   |   |   |   |   |--- class: 1
+|   |--- vitals_blood_pressure >  0.54
+|   |   |--- vitals_pain_level <= -0.47
+|   |   |   |--- vitals_weight <= 2.37
+|   |   |   |   |--- ICD_R42 <= 3.82
+|   |   |   |   |   |--- vitals_blood_pressure <= 1.47
+|   |   |   |   |   |   |--- incident_week <= 1.22
+|   |   |   |   |   |   |   |--- need_classification_baseline_administrative_and_regulatory <= 2.86
+|   |   |   |   |   |   |   |   |--- ICD_G93.40 <= 1.83
+|   |   |   |   |   |   |   |   |   |--- ICD_R26.2 <= 0.38
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_R26.2 >  0.38
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_G93.40 >  1.83
+|   |   |   |   |   |   |   |   |   |--- need_classification_chronic_disease_and_body_systems_management <= 1.34
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- need_classification_chronic_disease_and_body_systems_management >  1.34
+|   |   |   |   |   |   |   |   |   |   |--- ICD_R52 <= 1.59
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- ICD_R52 >  1.59
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- need_classification_baseline_administrative_and_regulatory >  2.86
+|   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 1.15
+|   |   |   |   |   |   |   |   |   |--- ICD_I73.9 <= 1.09
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_I73.9 >  1.09
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  1.15
+|   |   |   |   |   |   |   |   |   |--- ICD_I10 <= -0.47
+|   |   |   |   |   |   |   |   |   |   |--- ICD_Z51.5 <= 4.14
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- ICD_Z51.5 >  4.14
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_I10 >  -0.47
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- incident_week >  1.22
+|   |   |   |   |   |   |   |--- ICD_Z74.09 <= 1.57
+|   |   |   |   |   |   |   |   |--- need_classification_safety_falls_wandering_and_risk_prevention <= 2.43
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- need_classification_safety_falls_wandering_and_risk_prevention >  2.43
+|   |   |   |   |   |   |   |   |   |--- ICD_E66.9 <= 2.04
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_E66.9 >  2.04
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- ICD_Z74.09 >  1.57
+|   |   |   |   |   |   |   |   |--- need_classification_nutrition_hydration_and_swallowing <= 1.34
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- need_classification_nutrition_hydration_and_swallowing >  1.34
+|   |   |   |   |   |   |   |   |   |--- ICD_M62.81 <= -0.05
+|   |   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 0.82
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  0.82
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_M62.81 >  -0.05
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- vitals_blood_pressure >  1.47
+|   |   |   |   |   |   |--- need_classification_baseline_administrative_and_regulatory <= 2.86
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- need_classification_baseline_administrative_and_regulatory >  2.86
+|   |   |   |   |   |   |   |--- incident_week <= -0.86
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- incident_week >  -0.86
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- ICD_R42 >  3.82
+|   |   |   |   |   |--- incident_week <= -1.57
+|   |   |   |   |   |   |--- ICD_E87.6 <= 1.80
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- ICD_E87.6 >  1.80
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- incident_week >  -1.57
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- vitals_weight >  2.37
+|   |   |   |   |--- ICD_R41.841 <= 0.69
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- ICD_R41.841 >  0.69
+|   |   |   |   |   |--- class: 1
+|   |   |--- vitals_pain_level >  -0.47
+|   |   |   |--- ICD_R26.2 <= 0.38
+|   |   |   |   |--- ICD_A41.9 <= 1.10
+|   |   |   |   |   |--- age_at_incident <= -1.80
+|   |   |   |   |   |   |--- ICD_I10 <= -0.47
+|   |   |   |   |   |   |   |--- age_at_incident <= -2.48
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- age_at_incident >  -2.48
+|   |   |   |   |   |   |   |   |--- ICD_F33.9 <= 1.39
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- ICD_F33.9 >  1.39
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_I10 >  -0.47
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- age_at_incident >  -1.80
+|   |   |   |   |   |   |--- ICD_E44.0 <= 2.05
+|   |   |   |   |   |   |   |--- ICD_J44.9 <= 0.74
+|   |   |   |   |   |   |   |   |--- vitals_pain_level <= 2.65
+|   |   |   |   |   |   |   |   |   |--- ICD_Z95.0 <= 2.23
+|   |   |   |   |   |   |   |   |   |   |--- ICD_J44.1 <= 2.08
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 21
+|   |   |   |   |   |   |   |   |   |   |--- ICD_J44.1 >  2.08
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |--- ICD_Z95.0 >  2.23
+|   |   |   |   |   |   |   |   |   |   |--- ICD_I48.91 <= 1.10
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- ICD_I48.91 >  1.10
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- vitals_pain_level >  2.65
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_J44.9 >  0.74
+|   |   |   |   |   |   |   |   |--- ICD_G93.40 <= 1.83
+|   |   |   |   |   |   |   |   |   |--- age_at_incident <= 1.38
+|   |   |   |   |   |   |   |   |   |   |--- ICD_E55.9 <= 1.24
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 13
+|   |   |   |   |   |   |   |   |   |   |--- ICD_E55.9 >  1.24
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- age_at_incident >  1.38
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_G93.40 >  1.83
+|   |   |   |   |   |   |   |   |   |--- ICD_Z95.0 <= 2.23
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_Z95.0 >  2.23
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- ICD_E44.0 >  2.05
+|   |   |   |   |   |   |   |--- vitals_pain_level <= -0.00
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- vitals_pain_level >  -0.00
+|   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 0.81
+|   |   |   |   |   |   |   |   |   |--- need_classification_functional_status_adls_and_rehabilitation <= 3.25
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- need_classification_functional_status_adls_and_rehabilitation >  3.25
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  0.81
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- ICD_A41.9 >  1.10
+|   |   |   |   |   |--- vitals_pain_level <= -0.03
+|   |   |   |   |   |   |--- ICD_R29.6 <= 1.33
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_R29.6 >  1.33
+|   |   |   |   |   |   |   |--- ICD_E78.5 <= 0.02
+|   |   |   |   |   |   |   |   |--- need_classification_chronic_disease_and_body_systems_management <= 1.34
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- need_classification_chronic_disease_and_body_systems_management >  1.34
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_E78.5 >  0.02
+|   |   |   |   |   |   |   |   |--- ICD_M54.50 <= 1.94
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- ICD_M54.50 >  1.94
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- vitals_pain_level >  -0.03
+|   |   |   |   |   |   |--- vitals_blood_pressure <= 1.01
+|   |   |   |   |   |   |   |--- incident_week <= -1.11
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- incident_week >  -1.11
+|   |   |   |   |   |   |   |   |--- ICD_J96.01 <= 1.52
+|   |   |   |   |   |   |   |   |   |--- need_classification_nutrition_hydration_and_swallowing <= 1.34
+|   |   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 0.91
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  0.91
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- need_classification_nutrition_hydration_and_swallowing >  1.34
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_J96.01 >  1.52
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- vitals_blood_pressure >  1.01
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- ICD_R26.2 >  0.38
+|   |   |   |   |--- ICD_R26.81 <= 0.52
+|   |   |   |   |   |--- ICD_R60.9 <= 3.15
+|   |   |   |   |   |   |--- ICD_M54.50 <= 1.94
+|   |   |   |   |   |   |   |--- need_classification_nutrition_hydration_and_swallowing <= 1.34
+|   |   |   |   |   |   |   |   |--- age_at_incident <= 1.68
+|   |   |   |   |   |   |   |   |   |--- ICD_Z86.73 <= 1.88
+|   |   |   |   |   |   |   |   |   |   |--- ICD_D72.829 <= 2.43
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 16
+|   |   |   |   |   |   |   |   |   |   |--- ICD_D72.829 >  2.43
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_Z86.73 >  1.88
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- age_at_incident >  1.68
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- need_classification_nutrition_hydration_and_swallowing >  1.34
+|   |   |   |   |   |   |   |   |--- incident_week <= -0.27
+|   |   |   |   |   |   |   |   |   |--- ICD_J18.9 <= 1.42
+|   |   |   |   |   |   |   |   |   |   |--- ICD_I48.0 <= 1.45
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- ICD_I48.0 >  1.45
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_J18.9 >  1.42
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- incident_week >  -0.27
+|   |   |   |   |   |   |   |   |   |--- ICD_N18.9 <= 1.67
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_N18.9 >  1.67
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_M54.50 >  1.94
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- ICD_R60.9 >  3.15
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- ICD_R26.81 >  0.52
+|   |   |   |   |   |--- ICD_R27.9 <= 1.31
+|   |   |   |   |   |   |--- age_at_incident <= 0.93
+|   |   |   |   |   |   |   |--- ICD_J18.9 <= 1.42
+|   |   |   |   |   |   |   |   |--- ICD_Z74.1 <= 0.62
+|   |   |   |   |   |   |   |   |   |--- ICD_M62.81 <= -0.05
+|   |   |   |   |   |   |   |   |   |   |--- ICD_F41.9 <= 0.72
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- ICD_F41.9 >  0.72
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_M62.81 >  -0.05
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_Z74.1 >  0.62
+|   |   |   |   |   |   |   |   |   |--- ICD_W19.XXXD <= 1.68
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_W19.XXXD >  1.68
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_J18.9 >  1.42
+|   |   |   |   |   |   |   |   |--- ICD_R26.89 <= 0.79
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- ICD_R26.89 >  0.79
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- age_at_incident >  0.93
+|   |   |   |   |   |   |   |--- ICD_E11.65 <= 1.87
+|   |   |   |   |   |   |   |   |--- ICD_J44.9 <= 0.74
+|   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 1.05
+|   |   |   |   |   |   |   |   |   |   |--- ICD_E87.1 <= 1.57
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- ICD_E87.1 >  1.57
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  1.05
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_J44.9 >  0.74
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_E11.65 >  1.87
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- ICD_R27.9 >  1.31
+|   |   |   |   |   |   |--- class: 0
+|--- need_classification_nan >  0.66
+|   |--- therapy_nan <= -1.39
+|   |   |--- ICD_F03.918 <= 3.57
+|   |   |   |--- vitals_blood_pressure <= 0.61
+|   |   |   |   |--- ICD_R45.1 <= 4.37
+|   |   |   |   |   |--- ICD_R27.9 <= 1.31
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- ICD_R27.9 >  1.31
+|   |   |   |   |   |   |--- ICD_I25.10 <= 0.85
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_I25.10 >  0.85
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- ICD_R45.1 >  4.37
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- vitals_blood_pressure >  0.61
+|   |   |   |   |--- vitals_pain_level <= -0.47
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- vitals_pain_level >  -0.47
+|   |   |   |   |   |--- ICD_R41.841 <= 0.69
+|   |   |   |   |   |   |--- ICD_R53.1 <= 1.13
+|   |   |   |   |   |   |   |--- vitals_pain_level <= 1.16
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- vitals_pain_level >  1.16
+|   |   |   |   |   |   |   |   |--- ICD_E78.5 <= 0.02
+|   |   |   |   |   |   |   |   |   |--- ICD_I10 <= -0.47
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_I10 >  -0.47
+|   |   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 0.98
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  0.98
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |--- ICD_E78.5 >  0.02
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_R53.1 >  1.13
+|   |   |   |   |   |   |   |--- ICD_E11.9 <= 0.48
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- ICD_E11.9 >  0.48
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- ICD_R41.841 >  0.69
+|   |   |   |   |   |   |--- age_at_incident <= 0.71
+|   |   |   |   |   |   |   |--- ICD_F02.80 <= 2.84
+|   |   |   |   |   |   |   |   |--- ICD_I50.32 <= 2.06
+|   |   |   |   |   |   |   |   |   |--- ICD_G93.40 <= 1.83
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- ICD_G93.40 >  1.83
+|   |   |   |   |   |   |   |   |   |   |--- ICD_J18.9 <= 1.42
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- ICD_J18.9 >  1.42
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- ICD_I50.32 >  2.06
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_F02.80 >  2.84
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- age_at_incident >  0.71
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |--- ICD_F03.918 >  3.57
+|   |   |   |--- class: 1
+|   |--- therapy_nan >  -1.39
+|   |   |--- vitals_blood_pressure <= 0.26
+|   |   |   |--- vitals_weight <= 1.48
+|   |   |   |   |--- vitals_blood_pressure <= -0.65
+|   |   |   |   |   |--- vitals_weight <= 0.86
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- vitals_weight >  0.86
+|   |   |   |   |   |   |--- ICD_G47.00 <= 1.03
+|   |   |   |   |   |   |   |--- ICD_M54.50 <= 1.94
+|   |   |   |   |   |   |   |   |--- vitals_pain_level <= 2.56
+|   |   |   |   |   |   |   |   |   |--- vitals_weight <= 0.89
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- vitals_weight >  0.89
+|   |   |   |   |   |   |   |   |   |   |--- vitals_pain_level <= 1.42
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- vitals_pain_level >  1.42
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |--- vitals_pain_level >  2.56
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_M54.50 >  1.94
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_G47.00 >  1.03
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- vitals_blood_pressure >  -0.65
+|   |   |   |   |   |--- vitals_pain_level <= 0.73
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- vitals_pain_level >  0.73
+|   |   |   |   |   |   |--- ICD_R47.01 <= 2.19
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- ICD_R47.01 >  2.19
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- vitals_weight >  1.48
+|   |   |   |   |--- ICD_J30.9 <= 2.72
+|   |   |   |   |   |--- age_at_incident <= 0.86
+|   |   |   |   |   |   |--- age_at_incident <= -1.24
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- age_at_incident >  -1.24
+|   |   |   |   |   |   |   |--- ICD_E11.40 <= 1.87
+|   |   |   |   |   |   |   |   |--- vitals_pain_level <= 0.86
+|   |   |   |   |   |   |   |   |   |--- ICD_R45.1 <= 4.37
+|   |   |   |   |   |   |   |   |   |   |--- ICD_E78.2 <= 2.80
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- ICD_E78.2 >  2.80
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_R45.1 >  4.37
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- vitals_pain_level >  0.86
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_E11.40 >  1.87
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- age_at_incident >  0.86
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- ICD_J30.9 >  2.72
+|   |   |   |   |   |--- class: 0
+|   |   |--- vitals_blood_pressure >  0.26
+|   |   |   |--- vitals_pain_level <= -0.23
+|   |   |   |   |--- ICD_R26.2 <= 0.38
+|   |   |   |   |   |--- ICD_G89.29 <= 2.14
+|   |   |   |   |   |   |--- age_at_incident <= -0.94
+|   |   |   |   |   |   |   |--- ICD_G40.89 <= 2.02
+|   |   |   |   |   |   |   |   |--- ICD_F32.9 <= 1.61
+|   |   |   |   |   |   |   |   |   |--- ICD_N40.0 <= 1.85
+|   |   |   |   |   |   |   |   |   |   |--- ICD_A41.9 <= 1.10
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 20
+|   |   |   |   |   |   |   |   |   |   |--- ICD_A41.9 >  1.10
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_N40.0 >  1.85
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_F32.9 >  1.61
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_G40.89 >  2.02
+|   |   |   |   |   |   |   |   |--- ICD_J30.9 <= 2.72
+|   |   |   |   |   |   |   |   |   |--- ICD_Z74.09 <= 1.57
+|   |   |   |   |   |   |   |   |   |   |--- ICD_G47.33 <= 1.40
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- ICD_G47.33 >  1.40
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_Z74.09 >  1.57
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_J30.9 >  2.72
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- age_at_incident >  -0.94
+|   |   |   |   |   |   |   |--- ICD_F03.918 <= 3.57
+|   |   |   |   |   |   |   |   |--- ICD_E11.65 <= 1.87
+|   |   |   |   |   |   |   |   |   |--- ICD_N18.30 <= 1.27
+|   |   |   |   |   |   |   |   |   |   |--- ICD_F39 <= 2.95
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 38
+|   |   |   |   |   |   |   |   |   |   |--- ICD_F39 >  2.95
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |--- ICD_N18.30 >  1.27
+|   |   |   |   |   |   |   |   |   |   |--- ICD_D64.9 <= 0.77
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 14
+|   |   |   |   |   |   |   |   |   |   |--- ICD_D64.9 >  0.77
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- ICD_E11.65 >  1.87
+|   |   |   |   |   |   |   |   |   |--- age_at_incident <= -0.08
+|   |   |   |   |   |   |   |   |   |   |--- ICD_I50.9 <= 1.23
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- ICD_I50.9 >  1.23
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- age_at_incident >  -0.08
+|   |   |   |   |   |   |   |   |   |   |--- ICD_J45.909 <= 1.94
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- ICD_J45.909 >  1.94
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- ICD_F03.918 >  3.57
+|   |   |   |   |   |   |   |   |--- ICD_M81.0 <= 1.73
+|   |   |   |   |   |   |   |   |   |--- ICD_G20.A1 <= 3.42
+|   |   |   |   |   |   |   |   |   |   |--- ICD_I48.20 <= 2.24
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 10
+|   |   |   |   |   |   |   |   |   |   |--- ICD_I48.20 >  2.24
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- ICD_G20.A1 >  3.42
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_M81.0 >  1.73
+|   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 1.15
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  1.15
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- ICD_G89.29 >  2.14
+|   |   |   |   |   |   |--- ICD_E46 <= 1.11
+|   |   |   |   |   |   |   |--- incident_week <= 0.96
+|   |   |   |   |   |   |   |   |--- ICD_I48.91 <= 1.10
+|   |   |   |   |   |   |   |   |   |--- ICD_M62.50 <= 2.64
+|   |   |   |   |   |   |   |   |   |   |--- ICD_A41.9 <= 1.10
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |   |   |   |   |--- ICD_A41.9 >  1.10
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_M62.50 >  2.64
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_I48.91 >  1.10
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- incident_week >  0.96
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_E46 >  1.11
+|   |   |   |   |   |   |   |--- ICD_G30.9 <= 2.42
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_G30.9 >  2.42
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- ICD_R26.2 >  0.38
+|   |   |   |   |   |--- ICD_U07.1 <= 0.78
+|   |   |   |   |   |   |--- ICD_R53.1 <= 1.13
+|   |   |   |   |   |   |   |--- ICD_E78.2 <= 2.80
+|   |   |   |   |   |   |   |   |--- ICD_F03.918 <= 3.57
+|   |   |   |   |   |   |   |   |   |--- ICD_F02.80 <= 2.84
+|   |   |   |   |   |   |   |   |   |   |--- ICD_I50.9 <= 1.23
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 12
+|   |   |   |   |   |   |   |   |   |   |--- ICD_I50.9 >  1.23
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |   |   |   |   |   |--- ICD_F02.80 >  2.84
+|   |   |   |   |   |   |   |   |   |   |--- age_at_incident <= 1.08
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- age_at_incident >  1.08
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_F03.918 >  3.57
+|   |   |   |   |   |   |   |   |   |--- ICD_F03.90 <= 1.15
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_F03.90 >  1.15
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- ICD_E78.2 >  2.80
+|   |   |   |   |   |   |   |   |--- incident_week <= 0.86
+|   |   |   |   |   |   |   |   |   |--- ICD_D50.9 <= 2.09
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- ICD_D50.9 >  2.09
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- incident_week >  0.86
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_R53.1 >  1.13
+|   |   |   |   |   |   |   |--- ICD_E66.01 <= 0.95
+|   |   |   |   |   |   |   |   |--- ICD_Z86.73 <= 1.88
+|   |   |   |   |   |   |   |   |   |--- vitals_weight <= 1.61
+|   |   |   |   |   |   |   |   |   |   |--- ICD_E11.65 <= 1.87
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |   |   |   |   |--- ICD_E11.65 >  1.87
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- vitals_weight >  1.61
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_Z86.73 >  1.88
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_E66.01 >  0.95
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- ICD_U07.1 >  0.78
+|   |   |   |   |   |   |--- ICD_A41.9 <= 1.10
+|   |   |   |   |   |   |   |--- age_at_incident <= -0.45
+|   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 0.95
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  0.95
+|   |   |   |   |   |   |   |   |   |--- ICD_R26.81 <= 0.52
+|   |   |   |   |   |   |   |   |   |   |--- ICD_J44.9 <= 0.74
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- ICD_J44.9 >  0.74
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_R26.81 >  0.52
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- age_at_incident >  -0.45
+|   |   |   |   |   |   |   |   |--- ICD_R06.02 <= 1.99
+|   |   |   |   |   |   |   |   |   |--- ICD_E66.01 <= 0.95
+|   |   |   |   |   |   |   |   |   |   |--- vitals_pain_level <= -0.47
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- vitals_pain_level >  -0.47
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 12
+|   |   |   |   |   |   |   |   |   |--- ICD_E66.01 >  0.95
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_R06.02 >  1.99
+|   |   |   |   |   |   |   |   |   |--- ICD_I50.32 <= 2.06
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_I50.32 >  2.06
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- ICD_A41.9 >  1.10
+|   |   |   |   |   |   |   |--- ICD_R53.1 <= 1.13
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_R53.1 >  1.13
+|   |   |   |   |   |   |   |   |--- ICD_F02.818 <= 3.97
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- ICD_F02.818 >  3.97
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- vitals_pain_level >  -0.23
+|   |   |   |   |--- vitals_pain_level <= 1.96
+|   |   |   |   |   |--- vitals_pain_level <= 0.62
+|   |   |   |   |   |   |--- vitals_blood_pressure <= 0.34
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- vitals_blood_pressure >  0.34
+|   |   |   |   |   |   |   |--- vitals_blood_pressure <= 1.43
+|   |   |   |   |   |   |   |   |--- ICD_G93.41 <= 1.60
+|   |   |   |   |   |   |   |   |   |--- vitals_pain_level <= 0.17
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- vitals_pain_level >  0.17
+|   |   |   |   |   |   |   |   |   |   |--- ICD_H35.30 <= 5.43
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 20
+|   |   |   |   |   |   |   |   |   |   |--- ICD_H35.30 >  5.43
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_G93.41 >  1.60
+|   |   |   |   |   |   |   |   |   |--- ICD_R41.841 <= 0.69
+|   |   |   |   |   |   |   |   |   |   |--- ICD_R27.9 <= 1.31
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- ICD_R27.9 >  1.31
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_R41.841 >  0.69
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- vitals_blood_pressure >  1.43
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- vitals_pain_level >  0.62
+|   |   |   |   |   |   |--- incident_week <= 1.41
+|   |   |   |   |   |   |   |--- vitals_pain_level <= 0.67
+|   |   |   |   |   |   |   |   |--- ICD_F31.9 <= 2.11
+|   |   |   |   |   |   |   |   |   |--- ICD_F06.2 <= 7.01
+|   |   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure <= 1.18
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 22
+|   |   |   |   |   |   |   |   |   |   |--- vitals_blood_pressure >  1.18
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_F06.2 >  7.01
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- ICD_F31.9 >  2.11
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- vitals_pain_level >  0.67
+|   |   |   |   |   |   |   |   |--- vitals_pain_level <= 1.04
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- vitals_pain_level >  1.04
+|   |   |   |   |   |   |   |   |   |--- ICD_E44.0 <= 2.05
+|   |   |   |   |   |   |   |   |   |   |--- vitals_pain_level <= 1.12
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 23
+|   |   |   |   |   |   |   |   |   |   |--- vitals_pain_level >  1.12
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 28
+|   |   |   |   |   |   |   |   |   |--- ICD_E44.0 >  2.05
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- incident_week >  1.41
+|   |   |   |   |   |   |   |--- ICD_R26.2 <= 0.38
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_R26.2 >  0.38
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- vitals_pain_level >  1.96
+|   |   |   |   |   |--- age_at_incident <= -0.49
+|   |   |   |   |   |   |--- vitals_blood_pressure <= 0.71
+|   |   |   |   |   |   |   |--- incident_week <= 0.70
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- incident_week >  0.70
+|   |   |   |   |   |   |   |   |--- incident_week <= 1.02
+|   |   |   |   |   |   |   |   |   |--- ICD_R62.7 <= 2.07
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- ICD_R62.7 >  2.07
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- incident_week >  1.02
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- vitals_blood_pressure >  0.71
+|   |   |   |   |   |   |   |--- ICD_R47.01 <= 2.19
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- ICD_R47.01 >  2.19
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- age_at_incident >  -0.49
+|   |   |   |   |   |   |--- ICD_M81.0 <= 1.73
+|   |   |   |   |   |   |   |--- incident_week <= 1.35
+|   |   |   |   |   |   |   |   |--- vitals_pain_level <= 3.98
+|   |   |   |   |   |   |   |   |   |--- ICD_R26.2 <= 0.38
+|   |   |   |   |   |   |   |   |   |   |--- ICD_D72.829 <= 2.43
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 15
+|   |   |   |   |   |   |   |   |   |   |--- ICD_D72.829 >  2.43
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- ICD_R26.2 >  0.38
+|   |   |   |   |   |   |   |   |   |   |--- age_at_incident <= -0.11
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- age_at_incident >  -0.11
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 10
+|   |   |   |   |   |   |   |   |--- vitals_pain_level >  3.98
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- incident_week >  1.35
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- ICD_M81.0 >  1.73
+|   |   |   |   |   |   |   |--- class: 0

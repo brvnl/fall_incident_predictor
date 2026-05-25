@@ -1,0 +1,4 @@
+data/*.parquet
+src/eda.ipynb
+src/feature_engineering.ipynb
+src/test_ir.ipynb

@@ -1,0 +1,188 @@
+
+
+Read the list below containing medical needs, then cluster them into major categories. Return the original list mapped to the new categories:
+
+""
+CAA 06- Urinary Incontinence and Indwelling Catheter
+CAA 11- Falls
+*TCLC-Fall
+""
+Medications - Psychotropic Medication Use (CAA 17) 
+Behavioral Symptoms (CAA 09) 
+Falls (CAA 11) 
+CAA 08- Mood State
+Enjoys Current Activity Programs
+Respiratory/Pulmonary
+Advance Directives/Health Care Decision Making 
+Skin/Connective Tissue
+ADL/Mobility - Functional / Rehabilitation Potential
+Dehydration / Fluid Maintenance (CAA 14) 
+CAA 05- ADL - Functional / Rehabilitation Potential
+Elopement
+Infection
+Infection - Potential for/Alteration in
+ADL/Mobility - Functional / Rehabilitation Potential  (CAA 05) 
+Secured / Locked Unit
+Recreational Services
+Clinical Conditions
+Terminal Prognosis
+Nutritional Status (CAA 12) 
+Skin Issues (Non-Pressure)
+General Admission
+Communication (CAA 04) 
+Activities-short term
+Falls 
+Activities (CAA 10) 
+Medications - High Risk - (psych- diuretic- atb - ect.)
+Nutritional Status 
+Code Status 
+Cardiovascular/Circulatory
+Skin/Integumentary
+ADL/Mobility
+Mood State/Alteration of
+Safety
+Immunological (Infections)
+SAFETY AND RISK
+"Safety (Falls, Elopement, Secured Unit, Smoking, Restraints, etc)"
+Non-compliance
+Pressure Ulcers (CAA 16) 
+"Discharge plan, Advanced Directives, Hospice/Palliative care"
+Pressure Ulcers/Skin Breakdown
+Psychosocial Well-Being (CAA 07) 
+Falls
+Needs Reminders
+Hospice/Palliative Care
+CAA 09- Behavioral Symptoms
+COVID-19
+Insomnia
+Nutrition/Hydration
+Advanced Directives
+Nutritional Status (CAA 12)
+Code Status
+Smoking
+Pain Management
+Dental Care
+MEDICATION
+Hematological/Blood (also Chemo & Radiation)
+Advance Directives
+CAA 17- Psychotropic Medication Use
+PASRR
+Covid 19
+Behavior
+"Hearing, Speech, Vision"
+Falls (CAA 11)
+COVID 19
+Skin Interventions/Joyce E
+Pneumonia
+Discharge
+Discharge Planning
+Alzheimer's Care
+Bruising
+Advanced Directive - Full Code
+ADL's
+Nutrition & Hydration
+Non - Compliance
+CAA 02- Cognitive Loss / Dementia
+"Comfort (pain, sleep/rest)"
+CAA 10- Activities
+Discharge / Community Referral 
+UTI
+Skin Integrity
+Falls (actual or potential)
+Endocrine/Metabolic
+"Coping (mood, behavior, emotion, affect)"
+Strict Isolation
+CAA 12- Nutritional Status
+Bowel 
+Psychotropic Use/Mental Health
+Neurological
+*Activities
+Health Maintenance
+Medications
+Urinary Incontinence and Indwelling Catheter (CAA 06) 
+Smoking care plan
+Pain  
+Hospice
+Anxiety
+Skin and Wound*
+Terminal Prognosis / Hospice
+Infection Control
+Constipation
+Cognitive Loss / Dementia (CAA 02)
+"ACTIVITIES, ROUTINES and HABITS"
+Nutrition and Hydration
+Anti-infectives - Acute Care Plan
+COVID
+Advanced Directives - DNR / Full Code
+Anticoagulant
+Falls and Injury: Prevention and Management
+CAA 07- Psychosocial Well-Being
+Impaired Activity Patterns
+Nausea and/or Vomiting
+Anticipating Discharge
+Skin
+Discharge Plan
+ADL Care Plan
+Psychotropic Medications
+Nutrition
+Cardiovascular (heart-related)
+Enhanced Barrier Precautions 
+Conditions - Medical
+Skin/Pressure Ulcer (CAA 16)
+Skin/Wounds
+Safety and Supervision
+Musculoskeletal
+Admission / Discharge Planning / Community Referral (CAA 20)
+NURSING
+Behaviors
+Dental Care (CAA 15) 
+Gastro-intestinal/Bowels
+Visual Function (CAA 03)
+Medication Side Effects
+Activity care plan
+Behavior/Elopement (CAA 9)
+Community Referral (CAA 20) 
+Pneumonia/Upper Respiratory Infection
+Dysphagia 
+Functional
+Diet Order
+Restorative Program
+Elopement/Wandering
+Discharge/Community Referral (CAA 20) 
+Hematological/Blood (also Chemo&Radiation)
+Infections
+Communications 
+Behavioral Symptoms / Elopement / Wandering
+Mood State (CAA 08) 
+Immunological (Infections)/ EBP
+Pain (CAA 19) 
+Pain
+Side Rails
+Nutrition (CAA 12)
+ANTICOAGULANT THERAPY
+Medication Management
+Elopement/wandering
+MOOD & BEHAVIOR
+Physical Functioning
+Fall
+Restorative Nursing Programs
+Risk for Pressure and Skin Impairment 
+High Risk for Skin Alteration
+Continence/Catheter/Ostomy/Toileting
+Activities
+Labs
+BASELINE CAREPLANS
+Medications (many types) - Including Psychotropic Medication Use (CAA 17) 
+COVID Positive
+Allergies
+Immunological
+Skin Integrity -Prevention and Management
+Nutritional Status
+Hx of Trauma
+Nutritional/ Hydration/Swallowing
+Oxygen
+Enhanced Barrier Precautions
+CODE STATUS
+Disease Management
+Medications / Psychotropic Medication Use (CAA 17)
+"Medications - Includes Psychotropic Medication Use, ABT, & IV"

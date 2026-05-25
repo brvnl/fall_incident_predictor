@@ -1,0 +1,8 @@
+Training set performance for DT-STD:
+[[54716     1]
+ [    0  2119]]
+
+
+Test set performance for DT-STD:
+[[13586   114]
+ [  141   369]]
